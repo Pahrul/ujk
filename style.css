@@ -1,0 +1,16 @@
+h1 #judul1 {
+  padding-top: 30%;
+  margin-top: 30%;
+}
+
+#navbar-content {
+  padding-bottom: 10%;
+  margin-bottom: 10%;
+}
+
+#suggestBox li {
+  cursor: pointer;
+}
+#suggestBox li:hover {
+  background-color: #f0f0f0;
+}

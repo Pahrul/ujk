@@ -1,0 +1,62 @@
+html,
+body {
+  height: 100%; /* pastikan penuh tinggi layar */
+  margin: 0; /* hilangkan default margin */
+  padding: 0; /* hilangkan default padding */
+  display: flex;
+  flex-direction: column;
+}
+body > .container {
+  flex: 1; /* konten utama fleksibel */
+}
+
+p {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  color: #333;
+}
+
+.judul-2 {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+}
+body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+/*Footer*/
+footer .socials .bi {
+  margin-left: 10px;
+  margin-right: 10px;
+  color: azure;
+}
+
+footer .socials :hover {
+  /* background-color: #daac1d; */
+  color: #daac1d;
+  size: 10px;
+}
+
+footer .socials a {
+  color: #ffffff;
+  font-size: 20px;
+  margin: 0 10px;
+  transition: 0.3s;
+}
+
+.Footer-text {
+  color: #ffffff;
+}
+
+footer {
+  background-color: #3d2929;
+  padding: 20px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-top: auto; /* dorong footer ke paling bawah */
+  color: #fff;
+}
